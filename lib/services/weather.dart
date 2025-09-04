@@ -1,7 +1,7 @@
 import 'location.dart';
 import 'networking.dart';
 
-const weatherAPIKey = '468569ffccf43d91e879aecb891c2202';
+const weatherAPIKey = '';
 const openWeatherMapURL = 'https://api.openweathermap.org/data/2.5/weather';
 
 class WeatherModel {
